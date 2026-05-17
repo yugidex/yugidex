@@ -90,7 +90,7 @@ All decks contain **40 random cards**. The tier determines the rarity probabilit
 | Resource | Link |
 |----------|------|
 | **Website** | [yugidex.fun](https://yugidex.fun) |
-| **Documentation** | [yugidex-docs](../yugidex-docs/WHITEPAPER.md) |
+| **Documentation** | [Whitepaper](docs/WHITEPAPER.md) |
 | **Twitter / X** | [@yugidexfun](https://x.com/yugidexfun) |
 | **Telegram** | [t.me/yugidex](https://t.me/yugidex) |
 
